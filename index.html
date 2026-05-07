@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco Horizonte SV | El Motor Financiero de tu Negocio</title>
+    <style>
+        :root {
+            --azul-corporativo: #0a254a;
+            --dorado-premium: #b8925a;
+            --fondo-gris: #f4f7f6;
+            --blanco: #ffffff;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; color: #333; line-height: 1.6; scroll-behavior: smooth; }
+        
+        header { 
+            background: var(--azul-corporativo); 
+            padding: 1rem 5%; 
+            display: flex; justify-content: space-between; align-items: center; 
+            position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+        .brand { display: flex; align-items: center; }
+        .brand img { height: 60px; margin-right: 15px; }
+        .brand-text { color: var(--dorado-premium); font-size: 1.5rem; font-weight: bold; letter-spacing: 1px; }
+        nav a { color: var(--blanco); text-decoration: none; margin-left: 20px; font-size: 0.85rem; text-transform: uppercase; font-weight: 600; }
+        nav a:hover { color: var(--dorado-premium); }
+
+        .hero { 
+            background: linear-gradient(rgba(10, 37, 74, 0.8), rgba(10, 37, 74, 0.8)), 
+                        url('https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1500&q=80'); 
+            height: 60vh; background-size: cover; background-position: center;
+            display: flex; flex-direction: column; justify-content: center; align-items: center; 
+            color: var(--blanco); text-align: center; padding: 0 5%;
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; color: var(--dorado-premium); }
+
+        .container { padding: 5rem 10%; }
+        h2 { color: var(--azul-corporativo); text-align: center; margin-bottom: 3rem; text-transform: uppercase; letter-spacing: 2px; }
+        h2::after { content: ''; display: block; width: 60px; height: 4px; background: var(--dorado-premium); margin: 10px auto; }
+
+        /* Quienes Somos */
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; margin-bottom: 4rem; }
+        .about-text h3 { color: var(--azul-corporativo); border-bottom: 2px solid var(--dorado-premium); display: inline-block; margin-bottom: 1rem; }
+        .philosophy-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 3rem; }
+        .philosophy-card { background: var(--fondo-gris); padding: 2rem; border-radius: 10px; text-align: center; border-bottom: 4px solid var(--dorado-premium); }
+
+        /* Soluciones */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+        .card { background: var(--blanco); border-radius: 8px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); border-top: 4px solid var(--dorado-premium); }
+        .card-img { width: 100%; height: 180px; object-fit: cover; }
+        .card-body { padding: 1.5rem; }
+
+        /* Tablas */
+        .table-container { overflow-x: auto; margin-top: 2rem; margin-bottom: 3rem; }
+        table { width: 100%; border-collapse: collapse; background: var(--blanco); margin-bottom: 2rem; }
+        th, td { border: 1px solid #ddd; padding: 15px; text-align: left; }
+        th { background-color: var(--azul-corporativo); color: var(--blanco); }
+        tr:nth-child(even) { background-color: var(--fondo-gris); }
+
+        .info-box { background: #eef2f7; padding: 2rem; border-radius: 8px; border-left: 5px solid var(--azul-corporativo); margin-bottom: 2rem; }
+        footer { background: var(--azul-corporativo); color: var(--blanco); padding: 3rem 10%; text-align: center; border-top: 5px solid var(--dorado-premium); }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="brand">
+        <img src="image_576237.png" alt="Logo BH">
+        <div class="brand-text">BANCO HORIZONTE SV</div>
+    </div>
+    <nav>
+        <a href="#quienes-somos">Nosotros</a>
+        <a href="#soluciones">Soluciones</a>
+        <a href="#tarifario">Tarifas</a>
+        <a href="#transparencia">Legal</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>El Motor Financiero de tu Negocio</h1>
+    <p>Impulsando el crecimiento de las MIPYMES salvadoreñas con transparencia legal.</p>
+</section>
+
+<section id="quienes-somos" class="container">
+    <div class="about-grid">
+        <div class="about-text">
+            <h2>Nuestra Institución</h2>
+            <h3>Historia y Origen</h3>
+            <p><strong>Banco Horizonte SV</strong> nace de la visión de un grupo de profesionales en Administración y Contabilidad que identificaron una brecha crítica en el sistema financiero de El Salvador: la falta de apoyo real a las Micro, Pequeñas y Medianas Empresas (MIPYMES).</p>
+            <h3>Nuestra Identidad</h3>
+            <p>Ubicados en el corazón de San Bartolo, nos hemos consolidado como una entidad de carácter consultivo. No solo entregamos capital; brindamos la estructura financiera necesaria para que los negocios locales pasen de la subsistencia a la rentabilidad escalable.</p>
+        </div>
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1577415124269-fc1140a69e91?auto=format&fit=crop&w=600&q=80" alt="Nosotros" style="width:100%; border-radius:15px; box-shadow: 15px 15px 0px var(--dorado-premium);">
+        </div>
+    </div>
+    <div class="philosophy-grid">
+        <div class="philosophy-card">
+            <h3>Misión</h3>
+            <p>Impulsar el éxito de las MIPYMES salvadoreñas mediante financiamiento estratégico, asesoría técnica y soluciones digitales, fomentando el desarrollo económico local con transparencia y agilidad.</p>
+        </div>
+        <div class="philosophy-card">
+            <h3>Visión</h3>
+            <p>Ser el referente nacional en inclusión financiera y el motor principal del crecimiento empresarial en El Salvador para el año 2030.</p>
+        </div>
+    </div>
+</section>
+
+<section id="soluciones" class="container" style="background-color: var(--fondo-gris);">
+    <h2>Nuestras Soluciones Financieras</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=500&q=60" class="card-img">
+            <div class="card-body">
+                <h3>Crédito "Impulso Emprendedor"</h3>
+                <p>Microcréditos de aprobación inmediata para compra de materia prima y suministros de temporada.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=500&q=60" class="card-img">
+            <div class="card-body">
+                <h3>Financiamiento de Maquinaria</h3>
+                <p>Créditos a largo plazo para la adquisición de equipo industrial o transporte de carga.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=500&q=60" class="card-img">
+            <div class="card-body">
+                <h3>Banca Digital MIPYME</h3>
+                <p>Gestión de pagos QR y control financiero total desde tu dispositivo móvil con seguridad.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="tarifario" class="container">
+    <h2>Tarifario y Productos de Crédito</h2>
+    
+    <h3>Comparativa de Tarjetas de Crédito</h3>
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Beneficio / Cargo</th>
+                    <th>Horizonte Clásica</th>
+                    <th>Horizonte Gold</th>
+                    <th>Horizonte Business</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Público Objetivo</td><td>Emprendedores</td><td>Dueños de negocio</td><td>Compras corporativas</td></tr>
+                <tr><td>Tasa de Interés Nominal</td><td>28% anual</td><td>22% anual</td><td>18% anual</td></tr>
+                <tr><td>Tasa Efectiva (CAT)</td><td>32.5% anual</td><td>26.2% anual</td><td>21.4% anual</td></tr>
+                <tr><td>Membresía Anual</td><td>$0 (1er año)</td><td>$60.00</td><td>$85.00</td></tr>
+                <tr><td>Límite Sugerido</td><td>$500 - $1,500</td><td>$1,501 - $5,000</td><td>$2,000 - $15,000</td></tr>
+                <tr><td>Programa de Lealtad</td><td>1 Punto x $1</td><td>1.5 Puntos x $1</td><td>2% Cashback Hardware</td></tr>
+                <tr><td>Retiro de Efectivo</td><td>5% comisión</td><td>5% comisión</td><td>4% comisión</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h3>Tasas y Comisiones de Créditos Directos</h3>
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Concepto</th>
+                    <th>Tasa / Monto</th>
+                    <th>Impacto y Aplicación</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Tasa Interés Nominal</td><td>12.50% anual</td><td>Calculada sobre saldos insolutos mensualmente.</td></tr>
+                <tr><td>Interés Moratorio</td><td>5.00% adicional</td><td>Aplica tras 3 días de gracia sobre capital vencido.</td></tr>
+                <tr><td>Comisión Otorgamiento</td><td>1.50% + IVA</td><td>Cobro único inicial que afecta el Neto a Recibir.</td></tr>
+                <tr><td>Seguro de Vida (Deuda)</td><td>$0.45 x $1,000</td><td>Protección obligatoria ante fallecimiento del titular.</td></tr>
+                <tr><td>Seguro Daños (Equipo)</td><td>$2.50 mensual</td><td>Exclusivo para Maquinaria. Protege el activo fijo.</td></tr>
+                <tr><td>Gastos Formalización</td><td>$15.00 fijos</td><td>Cubre honorarios de notaría y registro del contrato.</td></tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<section class="container" style="background-color: var(--fondo-gris);">
+    <h2>Análisis Administrativo y Protección</h2>
+    <div class="info-box">
+        <h4>Cómo funcionan nuestras tasas para ti:</h4>
+        <ul>
+            <li><strong>Saldos Insolutos:</strong> El interés se calcula solo sobre lo que aún debes, permitiéndote ahorrar si abonas a capital.</li>
+            <li><strong>Mora y Disciplina:</strong> El recargo del 5% es una medida de protección para incentivar la solvencia del negocio.</li>
+            <li><strong>Seguros de Activos:</strong> El seguro de daños garantiza que si tu maquinaria falla o sufre un siniestro, tu deuda quede protegida.</li>
+        </ul>
+    </div>
+</section>
+
+<section id="transparencia" class="container">
+    <h2>Compromiso y Base Legal</h2>
+    <p style="text-align: center;">Operamos bajo el <strong>Código de Comercio de El Salvador</strong> y la <strong>Ley de Tarjetas de Crédito</strong>, garantizando transparencia total.</p>
+    <div style="text-align: center; margin-top: 2rem;">
+        <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=800&q=80" alt="Legalidad" style="max-width: 600px; width: 100%; border-radius: 10px;">
+    </div>
+</section>
+
+<footer>
+    <img src="image_576237.png" alt="Logo" style="height: 50px; margin-bottom: 1rem;">
+    <p><strong>BANCO HORIZONTE SV</strong><br>
+    "El Motor Financiero de tu Negocio" | San Bartolo, El Salvador | 2026</p>
+</footer>
+
+</body>
+</html>
